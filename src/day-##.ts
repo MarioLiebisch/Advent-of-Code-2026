@@ -1,7 +1,7 @@
 const example: string = "data/example-##.txt";
 const input: string = "data/input-##.txt";
 
-import fs from "fs";
+import { readInput } from "./lib/input";
 
 const solve_1 = (file: string): number => {
   console.log(file);
